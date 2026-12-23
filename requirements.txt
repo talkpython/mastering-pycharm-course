@@ -408,7 +408,7 @@ websocket-client==1.9.2
     # via jupyter-server
 webtest==3.0.7
     # via -r requirements.piptools
-werkzeug==3.1.8
+werkzeug==3.1.9
     # via
     #   -r requirements.piptools
     #   flask
